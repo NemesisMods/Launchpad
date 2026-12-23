@@ -48,6 +48,7 @@ Pass these rules on to any subagent that writes code or docs.
   - Everything added must be patchable into the GameCube version. Working only for one modded character against unmodded ones is acceptable.
   - Xbox Recomp-only work goes in LabBuilder (`src/recomp/`) or TurlinEngine.
   - Adding Recomp code to ImperfectLab (as with `src/core/xbox/`) is the maintainer's call, case by case. Propose it; don't default to it.
+- **One way to do each thing.** Don't add a feature for what a character can already do. For example, no "mute this sound" option: replace the sound with a silent file.
 - **Docs ship with the code.** Update them in the same commit, briefly.
   - `docs/FORMAT.md` covers only the `.imperfect` file format: keys, members, rules.
   - `docs/LIMITATIONS.md` covers only real game limits: what can't be done, why, and how it was tested.
