@@ -140,6 +140,12 @@ Work that's only for Xbox Recomp (15Cyber) belongs outside ImperfectLab: in LabB
 
 Very rarely, Recomp work has nowhere to live except ImperfectLab. The shared Xbox file-format code in `src/core/xbox/` is the existing example: LabBuilder and TurlinEngine both need it. The maintainer decides these case by case, so ask in an issue first. Don't make it your first choice.
 
+#### One way to do each thing
+
+Don't add a feature for something a character can already do. A second way to get the same result is more to learn, test and maintain.
+
+For example, don't add a "mute this sound" option: a character can already replace the sound with a silent file.
+
 #### FORMAT.md and LIMITATIONS.md
 
 Update these in the same commit as the code they describe, and keep them short.
